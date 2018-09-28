@@ -1,0 +1,36 @@
+**Project**: CONTENT DATA MANEGEMENT SYSTEM 
+__________________________________________________________________________________________________________________________
+**Team-3**
+
+* SIRISHA RELLA - 43
+* RAJESHWARI CHOLLETI – 08
+* NIKITHA PATEEL -39 
+* VINEETH DUDIPALLI – 11
+__________________________________________________________________________________________________________________________
+## **Project goal:**
+The main goal of the project is to facilitate the user work in creating, searching and retrieving the image collections based on metadata, author and category.
+
+### **Motivation**:
+We have friends who gets panicked when they get some allergy/infection and they are not aware how critical it is.  To overcome this problem and to ease the peoples lives by providing digital information we have come up with this idea. The project comprises of different kind of health data. 
+
+### **Significance**:
+Following are the key benefits of the application:
+1.	This application can be used by non-technical minds and can be accessible from anywhere.
+2.	It can be used by any size of business associations.
+3.	It is an open source project.
+4.	It has collaboration environment for content sharing.
+
+### **Objective**:
+Developing an open source application that ease the users work in digital data lifecycle management. 
+
+### **First Increment Report**:
+1.Login and Registration Page , where the user creates an account.There is also a provision for OAuth login. This information is stored in Firebase Database.
+2.User will be prompted to upload an image from his local system. This image is the stored in database.
+
+### **Implementation**:
+Created a project in WebStorm where user can login and Register to use the application. We also made use of Google API to ease the login process. User can upload images from his local system into the database. We made use of Google Firebase. 
+
+### **Home Page**:
+Here user can register to create an account, if already registered he can directly login to his account. 
+
+
